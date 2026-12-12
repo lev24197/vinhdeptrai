@@ -1,167 +1,167 @@
 {
   "deck_name": "Thử thách mỗi ngày 100 từ vựng",
-  "updated_at": "2026-12-12 00:15:00",
+  "updated_at": "2026-12-12 23:09:33",
   "summary": {
-    "streak_days": 66,
+    "streak_days": 1,
     "days_studied_past_30": 29,
-    "total_reviews_past_30": 18328,
-    "avg_reviews_day": 632,
+    "total_reviews_past_30": 20104,
+    "avg_reviews_day": 693,
     "total_deck_cards": 12300,
-    "total_all_time_reviews": 38961,
-    "total_collection_reviews": 46858
+    "total_all_time_reviews": 40943,
+    "total_collection_reviews": 48840
   },
   "today": {
-    "cards_studied": 0,
-    "time_minutes": 0.0,
-    "seconds_per_card": 0.0,
-    "again_count": 0,
-    "again_pct": 0.0,
-    "hard_count": 0,
-    "good_count": 0,
-    "easy_count": 0,
-    "learn": 0,
-    "review": 0,
-    "relearn": 0
+    "cards_studied": 1437,
+    "time_minutes": 75.32,
+    "seconds_per_card": 3.14,
+    "again_count": 149,
+    "again_pct": 10.37,
+    "hard_count": 114,
+    "good_count": 2,
+    "easy_count": 1172,
+    "learn": 55,
+    "review": 1180,
+    "relearn": 202
   },
   "card_counts": {
     "new": 847,
     "new_pct": 6.89,
-    "learning": 11,
-    "learning_pct": 0.09,
+    "learning": 14,
+    "learning_pct": 0.11,
     "relearning": 0,
-    "young": 3486,
-    "young_pct": 28.34,
-    "mature": 7956,
-    "mature_pct": 64.68,
+    "young": 2515,
+    "young_pct": 20.45,
+    "mature": 8924,
+    "mature_pct": 72.55,
     "suspended": 0,
     "buried": 0,
     "total": 12300
   },
   "future_due": {
-    "due_tomorrow": 258,
-    "total_future_30": 6359,
-    "avg_reviews_day": 205,
-    "daily_load": 269,
+    "due_tomorrow": 259,
+    "total_future_30": 5548,
+    "avg_reviews_day": 179,
+    "daily_load": 273,
     "days": [
       {
         "day": 0,
-        "count": 2610
+        "count": 1237
       },
       {
         "day": 1,
-        "count": 258
+        "count": 259
       },
       {
         "day": 2,
-        "count": 226
+        "count": 318
       },
       {
         "day": 3,
-        "count": 187
+        "count": 253
       },
       {
         "day": 4,
-        "count": 193
+        "count": 202
       },
       {
         "day": 5,
-        "count": 147
+        "count": 153
       },
       {
         "day": 6,
-        "count": 136
+        "count": 138
       },
       {
         "day": 7,
-        "count": 121
+        "count": 126
       },
       {
         "day": 8,
-        "count": 113
+        "count": 104
       },
       {
         "day": 9,
-        "count": 91
-      },
-      {
-        "day": 10,
-        "count": 86
-      },
-      {
-        "day": 11,
-        "count": 91
-      },
-      {
-        "day": 12,
-        "count": 90
-      },
-      {
-        "day": 13,
-        "count": 88
-      },
-      {
-        "day": 14,
-        "count": 91
-      },
-      {
-        "day": 15,
-        "count": 90
-      },
-      {
-        "day": 16,
-        "count": 100
-      },
-      {
-        "day": 17,
         "count": 97
       },
       {
-        "day": 18,
-        "count": 101
+        "day": 10,
+        "count": 132
       },
       {
-        "day": 19,
-        "count": 106
-      },
-      {
-        "day": 20,
-        "count": 102
-      },
-      {
-        "day": 21,
-        "count": 109
-      },
-      {
-        "day": 22,
-        "count": 103
-      },
-      {
-        "day": 23,
-        "count": 111
-      },
-      {
-        "day": 24,
-        "count": 131
-      },
-      {
-        "day": 25,
-        "count": 119
-      },
-      {
-        "day": 26,
-        "count": 124
-      },
-      {
-        "day": 27,
+        "day": 11,
         "count": 127
       },
       {
+        "day": 12,
+        "count": 126
+      },
+      {
+        "day": 13,
+        "count": 115
+      },
+      {
+        "day": 14,
+        "count": 119
+      },
+      {
+        "day": 15,
+        "count": 109
+      },
+      {
+        "day": 16,
+        "count": 111
+      },
+      {
+        "day": 17,
+        "count": 119
+      },
+      {
+        "day": 18,
+        "count": 119
+      },
+      {
+        "day": 19,
+        "count": 122
+      },
+      {
+        "day": 20,
+        "count": 121
+      },
+      {
+        "day": 21,
+        "count": 115
+      },
+      {
+        "day": 22,
+        "count": 122
+      },
+      {
+        "day": 23,
+        "count": 133
+      },
+      {
+        "day": 24,
+        "count": 129
+      },
+      {
+        "day": 25,
+        "count": 126
+      },
+      {
+        "day": 26,
+        "count": 140
+      },
+      {
+        "day": 27,
+        "count": 142
+      },
+      {
         "day": 28,
-        "count": 134
+        "count": 143
       },
       {
         "day": 29,
-        "count": 136
+        "count": 150
       },
       {
         "day": 30,
@@ -171,19 +171,11 @@
   },
   "reviews_history": {
     "days_studied_30": 29,
-    "total_reviews_30": 18328,
-    "avg_reviews_day": 610.9,
+    "total_reviews_30": 20104,
+    "avg_reviews_day": 670.1,
     "daily": [
       {
         "day_offset": -29,
-        "date": "2026-11-12",
-        "total": 206,
-        "mature": 0,
-        "young": 206,
-        "relearn": 0
-      },
-      {
-        "day_offset": -28,
         "date": "2026-11-13",
         "total": 945,
         "mature": 9,
@@ -191,7 +183,7 @@
         "relearn": 36
       },
       {
-        "day_offset": -27,
+        "day_offset": -28,
         "date": "2026-11-14",
         "total": 896,
         "mature": 3,
@@ -199,7 +191,7 @@
         "relearn": 86
       },
       {
-        "day_offset": -26,
+        "day_offset": -27,
         "date": "2026-11-15",
         "total": 1300,
         "mature": 4,
@@ -207,7 +199,7 @@
         "relearn": 60
       },
       {
-        "day_offset": -25,
+        "day_offset": -26,
         "date": "2026-11-16",
         "total": 834,
         "mature": 1,
@@ -215,7 +207,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -24,
+        "day_offset": -25,
         "date": "2026-11-17",
         "total": 411,
         "mature": 0,
@@ -223,7 +215,7 @@
         "relearn": 8
       },
       {
-        "day_offset": -23,
+        "day_offset": -24,
         "date": "2026-11-18",
         "total": 994,
         "mature": 5,
@@ -231,7 +223,7 @@
         "relearn": 197
       },
       {
-        "day_offset": -22,
+        "day_offset": -23,
         "date": "2026-11-19",
         "total": 1117,
         "mature": 8,
@@ -239,7 +231,7 @@
         "relearn": 245
       },
       {
-        "day_offset": -21,
+        "day_offset": -22,
         "date": "2026-11-20",
         "total": 359,
         "mature": 0,
@@ -247,7 +239,7 @@
         "relearn": 3
       },
       {
-        "day_offset": -20,
+        "day_offset": -21,
         "date": "2026-11-21",
         "total": 34,
         "mature": 0,
@@ -255,7 +247,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -19,
+        "day_offset": -20,
         "date": "2026-11-22",
         "total": 642,
         "mature": 10,
@@ -263,7 +255,7 @@
         "relearn": 27
       },
       {
-        "day_offset": -18,
+        "day_offset": -19,
         "date": "2026-11-23",
         "total": 1111,
         "mature": 12,
@@ -271,7 +263,7 @@
         "relearn": 88
       },
       {
-        "day_offset": -17,
+        "day_offset": -18,
         "date": "2026-11-24",
         "total": 899,
         "mature": 5,
@@ -279,7 +271,7 @@
         "relearn": 5
       },
       {
-        "day_offset": -16,
+        "day_offset": -17,
         "date": "2026-11-25",
         "total": 618,
         "mature": 1,
@@ -287,7 +279,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -15,
+        "day_offset": -16,
         "date": "2026-11-26",
         "total": 662,
         "mature": 15,
@@ -295,7 +287,7 @@
         "relearn": 67
       },
       {
-        "day_offset": -14,
+        "day_offset": -15,
         "date": "2026-11-27",
         "total": 1171,
         "mature": 7,
@@ -303,7 +295,7 @@
         "relearn": 58
       },
       {
-        "day_offset": -13,
+        "day_offset": -14,
         "date": "2026-11-28",
         "total": 797,
         "mature": 7,
@@ -311,7 +303,7 @@
         "relearn": 23
       },
       {
-        "day_offset": -12,
+        "day_offset": -13,
         "date": "2026-11-29",
         "total": 464,
         "mature": 2,
@@ -319,7 +311,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -11,
+        "day_offset": -12,
         "date": "2026-11-30",
         "total": 280,
         "mature": 4,
@@ -327,7 +319,7 @@
         "relearn": 46
       },
       {
-        "day_offset": -10,
+        "day_offset": -11,
         "date": "2026-12-01",
         "total": 597,
         "mature": 0,
@@ -335,7 +327,7 @@
         "relearn": 6
       },
       {
-        "day_offset": -9,
+        "day_offset": -10,
         "date": "2026-12-02",
         "total": 228,
         "mature": 3,
@@ -343,7 +335,7 @@
         "relearn": 27
       },
       {
-        "day_offset": -8,
+        "day_offset": -9,
         "date": "2026-12-03",
         "total": 1915,
         "mature": 50,
@@ -351,7 +343,7 @@
         "relearn": 248
       },
       {
-        "day_offset": -7,
+        "day_offset": -8,
         "date": "2026-12-04",
         "total": 354,
         "mature": 0,
@@ -359,7 +351,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -6,
+        "day_offset": -7,
         "date": "2026-12-05",
         "total": 684,
         "mature": 0,
@@ -367,7 +359,7 @@
         "relearn": 1
       },
       {
-        "day_offset": -5,
+        "day_offset": -6,
         "date": "2026-12-06",
         "total": 104,
         "mature": 0,
@@ -375,7 +367,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -4,
+        "day_offset": -5,
         "date": "2026-12-07",
         "total": 7,
         "mature": 0,
@@ -383,7 +375,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -3,
+        "day_offset": -4,
         "date": "2026-12-08",
         "total": 47,
         "mature": 24,
@@ -391,7 +383,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -2,
+        "day_offset": -3,
         "date": "2026-12-09",
         "total": 635,
         "mature": 6,
@@ -399,79 +391,87 @@
         "relearn": 11
       },
       {
-        "day_offset": -1,
+        "day_offset": -2,
         "date": "2026-12-10",
-        "total": 17,
-        "mature": 0,
-        "young": 6,
-        "relearn": 11
+        "total": 562,
+        "mature": 17,
+        "young": 497,
+        "relearn": 48
       },
       {
-        "day_offset": 0,
+        "day_offset": -1,
         "date": "2026-12-11",
         "total": 0,
         "mature": 0,
         "young": 0,
         "relearn": 0
+      },
+      {
+        "day_offset": 0,
+        "date": "2026-12-12",
+        "total": 1437,
+        "mature": 48,
+        "young": 1187,
+        "relearn": 202
       }
     ]
   },
   "intervals": {
-    "median_months": 2.0,
-    "median_days": 60,
+    "median_months": 2.17,
+    "median_days": 65,
     "bins": {
-      "1-5 ngày": 655,
-      "6-10 ngày": 2161,
-      "11-20 ngày": 670,
-      "21-30 ngày": 228,
-      "1-2 tháng": 2075,
-      "2-3 tháng": 5344,
-      "3-6 tháng": 236,
-      "6-12 tháng": 73,
-      "> 1 năm": 0
+      "1-5 ngày": 393,
+      "6-10 ngày": 1439,
+      "11-20 ngày": 683,
+      "21-30 ngày": 294,
+      "1-2 tháng": 2143,
+      "2-3 tháng": 5744,
+      "3-6 tháng": 631,
+      "6-12 tháng": 110,
+      "> 1 năm": 2
     }
   },
   "stability": {
-    "median_months": 2.01,
-    "median_days": 60.3,
+    "median_months": 2.19,
+    "median_days": 65.6,
     "bins": {
-      "0-10 ngày": 2867,
-      "11-30 ngày": 837,
-      "1-2 tháng": 1642,
-      "2-3 tháng": 5833,
-      "3-6 tháng": 205,
-      "6-12 tháng": 69,
+      "0-10 ngày": 1807,
+      "11-30 ngày": 992,
+      "1-2 tháng": 1712,
+      "2-3 tháng": 6207,
+      "3-6 tháng": 627,
+      "6-12 tháng": 108,
       "> 1 năm": 0
     }
   },
   "difficulty": {
     "median_pct": 0,
     "bins": {
-      "0-20%": 8914,
-      "21-40%": 392,
-      "41-60%": 618,
-      "61-80%": 420,
-      "81-100%": 1109
+      "0-20%": 8962,
+      "21-40%": 452,
+      "41-60%": 523,
+      "61-80%": 440,
+      "81-100%": 1076
     }
   },
   "retrievability": {
-    "average_pct": 91.9,
-    "estimated_knowledge_cards": 10522,
-    "estimated_knowledge_notes": 3507,
+    "average_pct": 94.4,
+    "estimated_knowledge_cards": 10809,
+    "estimated_knowledge_notes": 3603,
     "bins": {
-      "0-70%": 399,
-      "71-80%": 130,
-      "81-90%": 1864,
-      "91-95%": 5102,
-      "96-100%": 3958
+      "0-70%": 38,
+      "71-80%": 45,
+      "81-90%": 965,
+      "91-95%": 5111,
+      "96-100%": 5294
     }
   },
   "retention": {
     "today": {
-      "young": "N/A",
-      "mature": "N/A",
-      "total": "N/A",
-      "count": 0
+      "young": "92.1%",
+      "mature": "91.7%",
+      "total": "92.1%",
+      "count": 1180
     },
     "yesterday": {
       "young": "N/A",
@@ -480,22 +480,22 @@
       "count": 0
     },
     "last_week": {
-      "young": "90.8%",
-      "mature": "96.7%",
-      "total": "91.5%",
-      "count": 258
+      "young": "91.1%",
+      "mature": "94.7%",
+      "total": "91.3%",
+      "count": 1907
     },
     "last_month": {
-      "young": "89.7%",
-      "mature": "97.2%",
-      "total": "89.9%",
-      "count": 8152
+      "young": "89.9%",
+      "mature": "96.3%",
+      "total": "90.1%",
+      "count": 9804
     },
     "last_year": {
-      "young": "89.7%",
-      "mature": "97.6%",
-      "total": "89.8%",
-      "count": 16017
+      "young": "89.8%",
+      "mature": "96.9%",
+      "total": "89.9%",
+      "count": 17669
     }
   },
   "hourly_breakdown": [
@@ -591,8 +591,8 @@
     },
     {
       "hour": 18,
-      "count": 1154,
-      "pass_rate": 67.2
+      "count": 1167,
+      "pass_rate": 67.4
     },
     {
       "hour": 19,
@@ -601,43 +601,43 @@
     },
     {
       "hour": 20,
-      "count": 2261,
-      "pass_rate": 69.5
+      "count": 2824,
+      "pass_rate": 72.9
     },
     {
       "hour": 21,
-      "count": 5368,
-      "pass_rate": 72.5
+      "count": 6080,
+      "pass_rate": 74.5
     },
     {
       "hour": 22,
-      "count": 8463,
-      "pass_rate": 67.9
+      "count": 8677,
+      "pass_rate": 68.6
     },
     {
       "hour": 23,
-      "count": 6022,
-      "pass_rate": 75.8
+      "count": 6502,
+      "pass_rate": 76.8
     }
   ],
   "answer_buttons": {
     "learning": {
-      "again": 8210,
-      "hard": 256,
+      "again": 8212,
+      "hard": 342,
       "good": 455,
-      "easy": 11338
+      "easy": 11341
     },
     "young": {
-      "again": 1631,
-      "hard": 23,
-      "good": 30,
-      "easy": 14079
+      "again": 1772,
+      "hard": 60,
+      "good": 32,
+      "easy": 15486
     },
     "mature": {
-      "again": 6,
+      "again": 10,
       "hard": 0,
       "good": 0,
-      "easy": 248
+      "easy": 309
     }
   },
   "cards_added": {
@@ -646,152 +646,152 @@
     "daily": [
       {
         "day_offset": -29,
-        "date": "2026-11-12",
-        "count": 0
-      },
-      {
-        "day_offset": -28,
         "date": "2026-11-13",
         "count": 0
       },
       {
-        "day_offset": -27,
+        "day_offset": -28,
         "date": "2026-11-14",
         "count": 0
       },
       {
-        "day_offset": -26,
+        "day_offset": -27,
         "date": "2026-11-15",
         "count": 0
       },
       {
-        "day_offset": -25,
+        "day_offset": -26,
         "date": "2026-11-16",
         "count": 0
       },
       {
-        "day_offset": -24,
+        "day_offset": -25,
         "date": "2026-11-17",
         "count": 0
       },
       {
-        "day_offset": -23,
+        "day_offset": -24,
         "date": "2026-11-18",
         "count": 0
       },
       {
-        "day_offset": -22,
+        "day_offset": -23,
         "date": "2026-11-19",
         "count": 0
       },
       {
-        "day_offset": -21,
+        "day_offset": -22,
         "date": "2026-11-20",
         "count": 0
       },
       {
-        "day_offset": -20,
+        "day_offset": -21,
         "date": "2026-11-21",
         "count": 0
       },
       {
-        "day_offset": -19,
+        "day_offset": -20,
         "date": "2026-11-22",
         "count": 0
       },
       {
-        "day_offset": -18,
+        "day_offset": -19,
         "date": "2026-11-23",
         "count": 0
       },
       {
-        "day_offset": -17,
+        "day_offset": -18,
         "date": "2026-11-24",
         "count": 0
       },
       {
-        "day_offset": -16,
+        "day_offset": -17,
         "date": "2026-11-25",
         "count": 0
       },
       {
-        "day_offset": -15,
+        "day_offset": -16,
         "date": "2026-11-26",
         "count": 0
       },
       {
-        "day_offset": -14,
+        "day_offset": -15,
         "date": "2026-11-27",
         "count": 0
       },
       {
-        "day_offset": -13,
+        "day_offset": -14,
         "date": "2026-11-28",
         "count": 0
       },
       {
-        "day_offset": -12,
+        "day_offset": -13,
         "date": "2026-11-29",
         "count": 0
       },
       {
-        "day_offset": -11,
+        "day_offset": -12,
         "date": "2026-11-30",
         "count": 0
       },
       {
-        "day_offset": -10,
+        "day_offset": -11,
         "date": "2026-12-01",
         "count": 0
       },
       {
-        "day_offset": -9,
+        "day_offset": -10,
         "date": "2026-12-02",
         "count": 0
       },
       {
-        "day_offset": -8,
+        "day_offset": -9,
         "date": "2026-12-03",
         "count": 0
       },
       {
-        "day_offset": -7,
+        "day_offset": -8,
         "date": "2026-12-04",
         "count": 0
       },
       {
-        "day_offset": -6,
+        "day_offset": -7,
         "date": "2026-12-05",
         "count": 0
       },
       {
-        "day_offset": -5,
+        "day_offset": -6,
         "date": "2026-12-06",
         "count": 0
       },
       {
-        "day_offset": -4,
+        "day_offset": -5,
         "date": "2026-12-07",
         "count": 0
       },
       {
-        "day_offset": -3,
+        "day_offset": -4,
         "date": "2026-12-08",
         "count": 0
       },
       {
-        "day_offset": -2,
+        "day_offset": -3,
         "date": "2026-12-09",
         "count": 0
       },
       {
-        "day_offset": -1,
+        "day_offset": -2,
         "date": "2026-12-10",
         "count": 0
       },
       {
-        "day_offset": 0,
+        "day_offset": -1,
         "date": "2026-12-11",
+        "count": 0
+      },
+      {
+        "day_offset": 0,
+        "date": "2026-12-12",
         "count": 0
       }
     ]
@@ -1059,7 +1059,11 @@
     },
     {
       "date": "2026-12-10",
-      "count": 17
+      "count": 562
+    },
+    {
+      "date": "2026-12-12",
+      "count": 1437
     }
   ],
   "subdecks": [
@@ -1071,7 +1075,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 19,
+      "due": 26,
       "progress_pct": 100.0
     },
     {
@@ -1082,7 +1086,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 41,
+      "due": 20,
       "progress_pct": 100.0
     },
     {
@@ -1093,7 +1097,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 30,
+      "due": 21,
       "progress_pct": 100.0
     },
     {
@@ -1104,7 +1108,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 14,
+      "due": 19,
       "progress_pct": 100.0
     },
     {
@@ -1115,7 +1119,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 11,
+      "due": 7,
       "progress_pct": 100.0
     },
     {
@@ -1126,7 +1130,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 13,
+      "due": 15,
       "progress_pct": 100.0
     },
     {
@@ -1137,7 +1141,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 22,
+      "due": 11,
       "progress_pct": 100.0
     },
     {
@@ -1148,7 +1152,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 9,
+      "due": 7,
       "progress_pct": 100.0
     },
     {
@@ -1159,7 +1163,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 3,
+      "due": 2,
       "progress_pct": 100.0
     },
     {
@@ -1181,7 +1185,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 39,
+      "due": 20,
       "progress_pct": 100.0
     },
     {
@@ -1192,7 +1196,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 36,
+      "due": 22,
       "progress_pct": 100.0
     },
     {
@@ -1203,7 +1207,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 18,
+      "due": 6,
       "progress_pct": 100.0
     },
     {
@@ -1214,7 +1218,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 16,
+      "due": 14,
       "progress_pct": 100.0
     },
     {
@@ -1225,7 +1229,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 39,
+      "due": 19,
       "progress_pct": 100.0
     },
     {
@@ -1236,7 +1240,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 46,
+      "due": 22,
       "progress_pct": 100.0
     },
     {
@@ -1247,7 +1251,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 24,
+      "due": 12,
       "progress_pct": 100.0
     },
     {
@@ -1258,7 +1262,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 13,
+      "due": 8,
       "progress_pct": 100.0
     },
     {
@@ -1269,7 +1273,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 12,
+      "due": 6,
       "progress_pct": 100.0
     },
     {
@@ -1280,7 +1284,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 41,
+      "due": 18,
       "progress_pct": 100.0
     },
     {
@@ -1291,7 +1295,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 23,
+      "due": 9,
       "progress_pct": 100.0
     },
     {
@@ -1302,7 +1306,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 18,
+      "due": 6,
       "progress_pct": 100.0
     },
     {
@@ -1313,7 +1317,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 31,
+      "due": 16,
       "progress_pct": 100.0
     },
     {
@@ -1324,7 +1328,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 25,
+      "due": 6,
       "progress_pct": 100.0
     },
     {
@@ -1333,10 +1337,10 @@
       "name": "Y. Các loại hình nghệ thuật biểu diễn",
       "total": 300,
       "new": 0,
-      "learning": 1,
-      "review": 299,
-      "due": 55,
-      "progress_pct": 99.7
+      "learning": 0,
+      "review": 300,
+      "due": 17,
+      "progress_pct": 100.0
     },
     {
       "stt": 26,
@@ -1344,10 +1348,10 @@
       "name": "Z. Địa lý tự nhiên và Địa hình",
       "total": 300,
       "new": 0,
-      "learning": 1,
-      "review": 299,
-      "due": 63,
-      "progress_pct": 99.7
+      "learning": 3,
+      "review": 297,
+      "due": 23,
+      "progress_pct": 99.0
     },
     {
       "stt": 27,
@@ -1355,10 +1359,10 @@
       "name": "ZA. Trường đại học và Đời sống sinh viên",
       "total": 300,
       "new": 0,
-      "learning": 1,
-      "review": 299,
-      "due": 31,
-      "progress_pct": 99.7
+      "learning": 0,
+      "review": 300,
+      "due": 9,
+      "progress_pct": 100.0
     },
     {
       "stt": 28,
@@ -1368,7 +1372,7 @@
       "new": 0,
       "learning": 1,
       "review": 299,
-      "due": 66,
+      "due": 15,
       "progress_pct": 99.7
     },
     {
@@ -1379,7 +1383,7 @@
       "new": 231,
       "learning": 0,
       "review": 69,
-      "due": 37,
+      "due": 10,
       "progress_pct": 23.0
     },
     {
@@ -1390,7 +1394,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 135,
+      "due": 2,
       "progress_pct": 100.0
     },
     {
@@ -1399,10 +1403,10 @@
       "name": "ZE. Khóa luận và Nghiên cứu khoa học",
       "total": 300,
       "new": 0,
-      "learning": 0,
-      "review": 300,
-      "due": 125,
-      "progress_pct": 100.0
+      "learning": 1,
+      "review": 299,
+      "due": 7,
+      "progress_pct": 99.7
     },
     {
       "stt": 32,
@@ -1410,10 +1414,10 @@
       "name": "ZF. Văn phòng phẩm và Dụng cụ học tập",
       "total": 300,
       "new": 0,
-      "learning": 1,
-      "review": 299,
-      "due": 203,
-      "progress_pct": 99.7
+      "learning": 0,
+      "review": 300,
+      "due": 38,
+      "progress_pct": 100.0
     },
     {
       "stt": 33,
@@ -1423,7 +1427,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 231,
+      "due": 57,
       "progress_pct": 100.0
     },
     {
@@ -1434,7 +1438,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 261,
+      "due": 104,
       "progress_pct": 100.0
     },
     {
@@ -1445,7 +1449,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 235,
+      "due": 205,
       "progress_pct": 100.0
     },
     {
@@ -1456,7 +1460,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 245,
+      "due": 209,
       "progress_pct": 100.0
     },
     {
@@ -1465,10 +1469,10 @@
       "name": "ZK. Hội họa và Mỹ thuật",
       "total": 300,
       "new": 16,
-      "learning": 6,
-      "review": 278,
-      "due": 185,
-      "progress_pct": 92.7
+      "learning": 9,
+      "review": 275,
+      "due": 83,
+      "progress_pct": 91.7
     },
     {
       "stt": 38,
@@ -1478,7 +1482,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 138,
+      "due": 82,
       "progress_pct": 100.0
     },
     {
@@ -1489,7 +1493,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 53,
+      "due": 60,
       "progress_pct": 100.0
     },
     {
