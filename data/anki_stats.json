@@ -1,115 +1,115 @@
 {
   "deck_name": "Thử thách mỗi ngày 100 từ vựng",
-  "updated_at": "2026-12-14 23:28:21",
+  "updated_at": "2026-12-16 03:56:04",
   "summary": {
-    "streak_days": 2,
-    "days_studied_past_30": 28,
-    "total_reviews_past_30": 19987,
-    "avg_reviews_day": 714,
-    "total_deck_cards": 12300,
-    "total_all_time_reviews": 42667,
-    "total_collection_reviews": 50564
+    "streak_days": 4,
+    "days_studied_past_30": 29,
+    "total_reviews_past_30": 18764,
+    "avg_reviews_day": 647,
+    "total_deck_cards": 22800,
+    "total_all_time_reviews": 42744,
+    "total_collection_reviews": 50704
   },
   "today": {
-    "cards_studied": 0,
-    "time_minutes": 0.0,
-    "seconds_per_card": 0.0,
-    "again_count": 0,
-    "again_pct": 0.0,
+    "cards_studied": 60,
+    "time_minutes": 5.11,
+    "seconds_per_card": 5.11,
+    "again_count": 6,
+    "again_pct": 10.0,
     "hard_count": 0,
     "good_count": 0,
-    "easy_count": 0,
-    "learn": 0,
-    "review": 0,
+    "easy_count": 54,
+    "learn": 6,
+    "review": 54,
     "relearn": 0
   },
   "card_counts": {
-    "new": 828,
-    "new_pct": 6.73,
-    "learning": 15,
-    "learning_pct": 0.12,
+    "new": 11321,
+    "new_pct": 49.65,
+    "learning": 18,
+    "learning_pct": 0.08,
     "relearning": 0,
-    "young": 1460,
-    "young_pct": 11.87,
-    "mature": 9997,
-    "mature_pct": 81.28,
+    "young": 1434,
+    "young_pct": 6.29,
+    "mature": 10027,
+    "mature_pct": 43.98,
     "suspended": 0,
     "buried": 0,
-    "total": 12300
+    "total": 22800
   },
   "future_due": {
-    "due_tomorrow": 301,
-    "total_future_30": 4712,
-    "avg_reviews_day": 152,
-    "daily_load": 316,
+    "due_tomorrow": 228,
+    "total_future_30": 4830,
+    "avg_reviews_day": 156,
+    "daily_load": 246,
     "days": [
       {
         "day": 0,
-        "count": 326
+        "count": 573
       },
       {
         "day": 1,
-        "count": 301
+        "count": 228
       },
       {
         "day": 2,
-        "count": 227
+        "count": 184
       },
       {
         "day": 3,
-        "count": 182
+        "count": 148
       },
       {
         "day": 4,
-        "count": 145
+        "count": 141
       },
       {
         "day": 5,
-        "count": 140
+        "count": 110
       },
       {
         "day": 6,
-        "count": 108
+        "count": 116
       },
       {
         "day": 7,
-        "count": 115
+        "count": 145
       },
       {
         "day": 8,
-        "count": 144
-      },
-      {
-        "day": 9,
         "count": 138
       },
       {
+        "day": 9,
+        "count": 134
+      },
+      {
         "day": 10,
-        "count": 133
+        "count": 122
       },
       {
         "day": 11,
-        "count": 122
+        "count": 125
       },
       {
         "day": 12,
-        "count": 124
-      },
-      {
-        "day": 13,
         "count": 113
       },
       {
-        "day": 14,
+        "day": 13,
         "count": 122
       },
       {
-        "day": 15,
+        "day": 14,
         "count": 126
       },
       {
+        "day": 15,
+        "count": 133
+      },
+      {
         "day": 16,
-        "count": 132
+        "count": 128
       },
       {
         "day": 17,
@@ -117,15 +117,15 @@
       },
       {
         "day": 18,
-        "count": 128
-      },
-      {
-        "day": 19,
         "count": 127
       },
       {
-        "day": 20,
+        "day": 19,
         "count": 136
+      },
+      {
+        "day": 20,
+        "count": 140
       },
       {
         "day": 21,
@@ -133,11 +133,11 @@
       },
       {
         "day": 22,
-        "count": 138
+        "count": 133
       },
       {
         "day": 23,
-        "count": 133
+        "count": 151
       },
       {
         "day": 24,
@@ -145,45 +145,37 @@
       },
       {
         "day": 25,
-        "count": 151
-      },
-      {
-        "day": 26,
         "count": 152
       },
       {
-        "day": 27,
+        "day": 26,
         "count": 158
       },
       {
-        "day": 28,
+        "day": 27,
         "count": 145
       },
       {
-        "day": 29,
+        "day": 28,
         "count": 172
       },
       {
-        "day": 30,
+        "day": 29,
         "count": 155
+      },
+      {
+        "day": 30,
+        "count": 156
       }
     ]
   },
   "reviews_history": {
-    "days_studied_30": 28,
-    "total_reviews_30": 19987,
-    "avg_reviews_day": 666.2,
+    "days_studied_30": 29,
+    "total_reviews_30": 18764,
+    "avg_reviews_day": 625.5,
     "daily": [
       {
         "day_offset": -29,
-        "date": "2026-11-15",
-        "total": 1300,
-        "mature": 4,
-        "young": 1236,
-        "relearn": 60
-      },
-      {
-        "day_offset": -28,
         "date": "2026-11-16",
         "total": 834,
         "mature": 1,
@@ -191,7 +183,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -27,
+        "day_offset": -28,
         "date": "2026-11-17",
         "total": 411,
         "mature": 0,
@@ -199,7 +191,7 @@
         "relearn": 8
       },
       {
-        "day_offset": -26,
+        "day_offset": -27,
         "date": "2026-11-18",
         "total": 994,
         "mature": 5,
@@ -207,7 +199,7 @@
         "relearn": 197
       },
       {
-        "day_offset": -25,
+        "day_offset": -26,
         "date": "2026-11-19",
         "total": 1117,
         "mature": 8,
@@ -215,7 +207,7 @@
         "relearn": 245
       },
       {
-        "day_offset": -24,
+        "day_offset": -25,
         "date": "2026-11-20",
         "total": 359,
         "mature": 0,
@@ -223,7 +215,7 @@
         "relearn": 3
       },
       {
-        "day_offset": -23,
+        "day_offset": -24,
         "date": "2026-11-21",
         "total": 34,
         "mature": 0,
@@ -231,7 +223,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -22,
+        "day_offset": -23,
         "date": "2026-11-22",
         "total": 642,
         "mature": 10,
@@ -239,7 +231,7 @@
         "relearn": 27
       },
       {
-        "day_offset": -21,
+        "day_offset": -22,
         "date": "2026-11-23",
         "total": 1111,
         "mature": 12,
@@ -247,7 +239,7 @@
         "relearn": 88
       },
       {
-        "day_offset": -20,
+        "day_offset": -21,
         "date": "2026-11-24",
         "total": 899,
         "mature": 5,
@@ -255,7 +247,7 @@
         "relearn": 5
       },
       {
-        "day_offset": -19,
+        "day_offset": -20,
         "date": "2026-11-25",
         "total": 618,
         "mature": 1,
@@ -263,7 +255,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -18,
+        "day_offset": -19,
         "date": "2026-11-26",
         "total": 662,
         "mature": 15,
@@ -271,7 +263,7 @@
         "relearn": 67
       },
       {
-        "day_offset": -17,
+        "day_offset": -18,
         "date": "2026-11-27",
         "total": 1171,
         "mature": 7,
@@ -279,7 +271,7 @@
         "relearn": 58
       },
       {
-        "day_offset": -16,
+        "day_offset": -17,
         "date": "2026-11-28",
         "total": 797,
         "mature": 7,
@@ -287,7 +279,7 @@
         "relearn": 23
       },
       {
-        "day_offset": -15,
+        "day_offset": -16,
         "date": "2026-11-29",
         "total": 464,
         "mature": 2,
@@ -295,7 +287,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -14,
+        "day_offset": -15,
         "date": "2026-11-30",
         "total": 280,
         "mature": 4,
@@ -303,7 +295,7 @@
         "relearn": 46
       },
       {
-        "day_offset": -13,
+        "day_offset": -14,
         "date": "2026-12-01",
         "total": 597,
         "mature": 0,
@@ -311,7 +303,7 @@
         "relearn": 6
       },
       {
-        "day_offset": -12,
+        "day_offset": -13,
         "date": "2026-12-02",
         "total": 228,
         "mature": 3,
@@ -319,7 +311,7 @@
         "relearn": 27
       },
       {
-        "day_offset": -11,
+        "day_offset": -12,
         "date": "2026-12-03",
         "total": 1915,
         "mature": 50,
@@ -327,7 +319,7 @@
         "relearn": 248
       },
       {
-        "day_offset": -10,
+        "day_offset": -11,
         "date": "2026-12-04",
         "total": 354,
         "mature": 0,
@@ -335,7 +327,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -9,
+        "day_offset": -10,
         "date": "2026-12-05",
         "total": 684,
         "mature": 0,
@@ -343,7 +335,7 @@
         "relearn": 1
       },
       {
-        "day_offset": -8,
+        "day_offset": -9,
         "date": "2026-12-06",
         "total": 104,
         "mature": 0,
@@ -351,7 +343,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -7,
+        "day_offset": -8,
         "date": "2026-12-07",
         "total": 7,
         "mature": 0,
@@ -359,7 +351,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -6,
+        "day_offset": -7,
         "date": "2026-12-08",
         "total": 47,
         "mature": 24,
@@ -367,7 +359,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -5,
+        "day_offset": -6,
         "date": "2026-12-09",
         "total": 635,
         "mature": 6,
@@ -375,7 +367,7 @@
         "relearn": 11
       },
       {
-        "day_offset": -4,
+        "day_offset": -5,
         "date": "2026-12-10",
         "total": 562,
         "mature": 17,
@@ -383,7 +375,7 @@
         "relearn": 48
       },
       {
-        "day_offset": -3,
+        "day_offset": -4,
         "date": "2026-12-11",
         "total": 0,
         "mature": 0,
@@ -391,7 +383,7 @@
         "relearn": 0
       },
       {
-        "day_offset": -2,
+        "day_offset": -3,
         "date": "2026-12-12",
         "total": 1961,
         "mature": 109,
@@ -399,7 +391,7 @@
         "relearn": 223
       },
       {
-        "day_offset": -1,
+        "day_offset": -2,
         "date": "2026-12-13",
         "total": 1200,
         "mature": 132,
@@ -407,11 +399,19 @@
         "relearn": 136
       },
       {
-        "day_offset": 0,
+        "day_offset": -1,
         "date": "2026-12-14",
-        "total": 0,
+        "total": 17,
         "mature": 0,
-        "young": 0,
+        "young": 17,
+        "relearn": 0
+      },
+      {
+        "day_offset": 0,
+        "date": "2026-12-15",
+        "total": 60,
+        "mature": 14,
+        "young": 46,
         "relearn": 0
       }
     ]
@@ -420,82 +420,82 @@
     "median_months": 2.27,
     "median_days": 68,
     "bins": {
-      "1-5 ngày": 368,
-      "6-10 ngày": 526,
-      "11-20 ngày": 566,
-      "21-30 ngày": 351,
-      "1-2 tháng": 2201,
-      "2-3 tháng": 6477,
-      "3-6 tháng": 716,
-      "6-12 tháng": 241,
-      "> 1 năm": 11
+      "1-5 ngày": 366,
+      "6-10 ngày": 505,
+      "11-20 ngày": 563,
+      "21-30 ngày": 350,
+      "1-2 tháng": 2208,
+      "2-3 tháng": 6488,
+      "3-6 tháng": 720,
+      "6-12 tháng": 249,
+      "> 1 năm": 12
     }
   },
   "stability": {
     "median_months": 2.19,
     "median_days": 65.6,
     "bins": {
-      "0-10 ngày": 894,
-      "11-30 ngày": 910,
-      "1-2 tháng": 1781,
-      "2-3 tháng": 6937,
-      "3-6 tháng": 702,
-      "6-12 tháng": 248,
-      "> 1 năm": 0
+      "0-10 ngày": 873,
+      "11-30 ngày": 907,
+      "1-2 tháng": 1791,
+      "2-3 tháng": 6946,
+      "3-6 tháng": 705,
+      "6-12 tháng": 255,
+      "> 1 năm": 2
     }
   },
   "difficulty": {
     "median_pct": 0,
     "bins": {
-      "0-20%": 9127,
+      "0-20%": 9130,
       "21-40%": 310,
-      "41-60%": 519,
-      "61-80%": 462,
-      "81-100%": 1054
+      "41-60%": 522,
+      "61-80%": 451,
+      "81-100%": 1066
     }
   },
   "retrievability": {
-    "average_pct": 95.0,
-    "estimated_knowledge_cards": 10902,
-    "estimated_knowledge_notes": 3634,
+    "average_pct": 94.7,
+    "estimated_knowledge_cards": 10867,
+    "estimated_knowledge_notes": 3622,
     "bins": {
-      "0-70%": 75,
+      "0-70%": 94,
       "71-80%": 67,
-      "81-90%": 347,
-      "91-95%": 5008,
-      "96-100%": 5975
+      "81-90%": 446,
+      "91-95%": 5216,
+      "96-100%": 5656
     }
   },
   "retention": {
     "today": {
+      "young": "95.0%",
+      "mature": "100.0%",
+      "total": "96.3%",
+      "count": 54
+    },
+    "yesterday": {
       "young": "N/A",
       "mature": "N/A",
       "total": "N/A",
       "count": 0
     },
-    "yesterday": {
-      "young": "94.6%",
-      "mature": "94.7%",
-      "total": "94.6%",
-      "count": 1003
-    },
     "last_week": {
       "young": "93.3%",
-      "mature": "95.5%",
+      "mature": "95.3%",
       "total": "93.5%",
-      "count": 3403
+      "count": 3432
     },
     "last_month": {
-      "young": "90.5%",
-      "mature": "96.0%",
-      "total": "90.8%",
-      "count": 10618
+      "young": "90.9%",
+      "mature": "96.5%",
+      "total": "91.1%",
+      "count": 10103
     },
     "last_year": {
-      "young": "90.2%",
-      "mature": "96.5%",
+      "young": "90.3%",
+      "mature": "96.6%",
       "total": "90.4%",
-      "count": 19165
+      "count": 19219
     }
   },
   "hourly_breakdown": [
@@ -546,18 +546,18 @@
     },
     {
       "hour": 9,
-      "count": 840,
-      "pass_rate": 74.4
+      "count": 842,
+      "pass_rate": 74.3
     },
     {
       "hour": 10,
-      "count": 1229,
-      "pass_rate": 70.6
+      "count": 1232,
+      "pass_rate": 70.5
     },
     {
       "hour": 11,
-      "count": 577,
-      "pass_rate": 62.4
+      "count": 589,
+      "pass_rate": 63.2
     },
     {
       "hour": 12,
@@ -566,8 +566,8 @@
     },
     {
       "hour": 13,
-      "count": 678,
-      "pass_rate": 71.7
+      "count": 722,
+      "pass_rate": 73.1
     },
     {
       "hour": 14,
@@ -576,8 +576,8 @@
     },
     {
       "hour": 15,
-      "count": 747,
-      "pass_rate": 66.3
+      "count": 748,
+      "pass_rate": 66.2
     },
     {
       "hour": 16,
@@ -616,183 +616,183 @@
     },
     {
       "hour": 23,
-      "count": 7067,
-      "pass_rate": 77.8
+      "count": 7082,
+      "pass_rate": 77.7
     }
   ],
   "answer_buttons": {
     "learning": {
-      "again": 8230,
+      "again": 8247,
       "hard": 388,
       "good": 455,
-      "easy": 11348
+      "easy": 11354
     },
     "young": {
-      "again": 1819,
+      "again": 1821,
       "hard": 92,
       "good": 33,
-      "easy": 16709
+      "easy": 16747
     },
     "mature": {
       "again": 18,
       "hard": 1,
       "good": 0,
-      "easy": 493
+      "easy": 507
     }
   },
   "cards_added": {
-    "total_added_30": 0,
-    "avg_added_day": 0,
+    "total_added_30": 10500,
+    "avg_added_day": 350,
     "daily": [
       {
         "day_offset": -29,
-        "date": "2026-11-15",
-        "count": 0
-      },
-      {
-        "day_offset": -28,
         "date": "2026-11-16",
         "count": 0
       },
       {
-        "day_offset": -27,
+        "day_offset": -28,
         "date": "2026-11-17",
         "count": 0
       },
       {
-        "day_offset": -26,
+        "day_offset": -27,
         "date": "2026-11-18",
         "count": 0
       },
       {
-        "day_offset": -25,
+        "day_offset": -26,
         "date": "2026-11-19",
         "count": 0
       },
       {
-        "day_offset": -24,
+        "day_offset": -25,
         "date": "2026-11-20",
         "count": 0
       },
       {
-        "day_offset": -23,
+        "day_offset": -24,
         "date": "2026-11-21",
         "count": 0
       },
       {
-        "day_offset": -22,
+        "day_offset": -23,
         "date": "2026-11-22",
         "count": 0
       },
       {
-        "day_offset": -21,
+        "day_offset": -22,
         "date": "2026-11-23",
         "count": 0
       },
       {
-        "day_offset": -20,
+        "day_offset": -21,
         "date": "2026-11-24",
         "count": 0
       },
       {
-        "day_offset": -19,
+        "day_offset": -20,
         "date": "2026-11-25",
         "count": 0
       },
       {
-        "day_offset": -18,
+        "day_offset": -19,
         "date": "2026-11-26",
         "count": 0
       },
       {
-        "day_offset": -17,
+        "day_offset": -18,
         "date": "2026-11-27",
         "count": 0
       },
       {
-        "day_offset": -16,
+        "day_offset": -17,
         "date": "2026-11-28",
         "count": 0
       },
       {
-        "day_offset": -15,
+        "day_offset": -16,
         "date": "2026-11-29",
         "count": 0
       },
       {
-        "day_offset": -14,
+        "day_offset": -15,
         "date": "2026-11-30",
         "count": 0
       },
       {
-        "day_offset": -13,
+        "day_offset": -14,
         "date": "2026-12-01",
         "count": 0
       },
       {
-        "day_offset": -12,
+        "day_offset": -13,
         "date": "2026-12-02",
         "count": 0
       },
       {
-        "day_offset": -11,
+        "day_offset": -12,
         "date": "2026-12-03",
         "count": 0
       },
       {
-        "day_offset": -10,
+        "day_offset": -11,
         "date": "2026-12-04",
         "count": 0
       },
       {
-        "day_offset": -9,
+        "day_offset": -10,
         "date": "2026-12-05",
         "count": 0
       },
       {
-        "day_offset": -8,
+        "day_offset": -9,
         "date": "2026-12-06",
         "count": 0
       },
       {
-        "day_offset": -7,
+        "day_offset": -8,
         "date": "2026-12-07",
         "count": 0
       },
       {
-        "day_offset": -6,
+        "day_offset": -7,
         "date": "2026-12-08",
         "count": 0
       },
       {
-        "day_offset": -5,
+        "day_offset": -6,
         "date": "2026-12-09",
         "count": 0
       },
       {
-        "day_offset": -4,
+        "day_offset": -5,
         "date": "2026-12-10",
         "count": 0
       },
       {
-        "day_offset": -3,
+        "day_offset": -4,
         "date": "2026-12-11",
         "count": 0
       },
       {
-        "day_offset": -2,
+        "day_offset": -3,
         "date": "2026-12-12",
         "count": 0
       },
       {
-        "day_offset": -1,
+        "day_offset": -2,
         "date": "2026-12-13",
         "count": 0
       },
       {
-        "day_offset": 0,
+        "day_offset": -1,
         "date": "2026-12-14",
         "count": 0
+      },
+      {
+        "day_offset": 0,
+        "date": "2026-12-15",
+        "count": 10500
       }
     ]
   },
@@ -1068,6 +1068,14 @@
     {
       "date": "2026-12-13",
       "count": 1200
+    },
+    {
+      "date": "2026-12-14",
+      "count": 17
+    },
+    {
+      "date": "2026-12-15",
+      "count": 60
     }
   ],
   "subdecks": [
@@ -1079,7 +1087,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 9,
+      "due": 4,
       "progress_pct": 100.0
     },
     {
@@ -1090,7 +1098,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 5,
+      "due": 16,
       "progress_pct": 100.0
     },
     {
@@ -1101,7 +1109,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 6,
+      "due": 12,
       "progress_pct": 100.0
     },
     {
@@ -1112,7 +1120,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 5,
+      "due": 9,
       "progress_pct": 100.0
     },
     {
@@ -1123,7 +1131,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 4,
+      "due": 8,
       "progress_pct": 100.0
     },
     {
@@ -1134,7 +1142,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 1,
+      "due": 4,
       "progress_pct": 100.0
     },
     {
@@ -1145,7 +1153,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 6,
+      "due": 10,
       "progress_pct": 100.0
     },
     {
@@ -1156,7 +1164,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 3,
+      "due": 7,
       "progress_pct": 100.0
     },
     {
@@ -1189,7 +1197,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 4,
+      "due": 10,
       "progress_pct": 100.0
     },
     {
@@ -1200,7 +1208,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 3,
+      "due": 6,
       "progress_pct": 100.0
     },
     {
@@ -1222,7 +1230,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 1,
+      "due": 2,
       "progress_pct": 100.0
     },
     {
@@ -1233,7 +1241,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 5,
+      "due": 7,
       "progress_pct": 100.0
     },
     {
@@ -1244,7 +1252,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 6,
+      "due": 8,
       "progress_pct": 100.0
     },
     {
@@ -1255,7 +1263,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 4,
+      "due": 0,
       "progress_pct": 100.0
     },
     {
@@ -1266,7 +1274,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 2,
+      "due": 0,
       "progress_pct": 100.0
     },
     {
@@ -1288,7 +1296,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 2,
+      "due": 5,
       "progress_pct": 100.0
     },
     {
@@ -1299,7 +1307,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 3,
+      "due": 8,
       "progress_pct": 100.0
     },
     {
@@ -1310,7 +1318,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 1,
+      "due": 3,
       "progress_pct": 100.0
     },
     {
@@ -1321,7 +1329,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 4,
+      "due": 7,
       "progress_pct": 100.0
     },
     {
@@ -1332,7 +1340,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 0,
+      "due": 1,
       "progress_pct": 100.0
     },
     {
@@ -1343,7 +1351,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 9,
+      "due": 16,
       "progress_pct": 100.0
     },
     {
@@ -1354,7 +1362,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 16,
+      "due": 21,
       "progress_pct": 100.0
     },
     {
@@ -1365,7 +1373,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 3,
+      "due": 5,
       "progress_pct": 100.0
     },
     {
@@ -1376,7 +1384,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 13,
+      "due": 18,
       "progress_pct": 100.0
     },
     {
@@ -1385,10 +1393,10 @@
       "name": "ZC. Thuật ngữ âm nhạc và Bản nhạc",
       "total": 300,
       "new": 212,
-      "learning": 15,
-      "review": 73,
-      "due": 9,
-      "progress_pct": 24.3
+      "learning": 13,
+      "review": 75,
+      "due": 13,
+      "progress_pct": 25.0
     },
     {
       "stt": 30,
@@ -1409,7 +1417,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 9,
+      "due": 14,
       "progress_pct": 100.0
     },
     {
@@ -1420,7 +1428,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 13,
+      "due": 21,
       "progress_pct": 100.0
     },
     {
@@ -1431,7 +1439,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 17,
+      "due": 25,
       "progress_pct": 100.0
     },
     {
@@ -1442,7 +1450,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 12,
+      "due": 22,
       "progress_pct": 100.0
     },
     {
@@ -1453,7 +1461,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 10,
+      "due": 16,
       "progress_pct": 100.0
     },
     {
@@ -1464,7 +1472,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 8,
+      "due": 13,
       "progress_pct": 100.0
     },
     {
@@ -1475,7 +1483,7 @@
       "new": 16,
       "learning": 0,
       "review": 284,
-      "due": 60,
+      "due": 102,
       "progress_pct": 94.7
     },
     {
@@ -1486,7 +1494,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 57,
+      "due": 113,
       "progress_pct": 100.0
     },
     {
@@ -1495,15 +1503,26 @@
       "name": "ZM. Các môn học hàn lâm",
       "total": 300,
       "new": 0,
-      "learning": 0,
-      "review": 300,
-      "due": 8,
-      "progress_pct": 100.0
+      "learning": 2,
+      "review": 298,
+      "due": 39,
+      "progress_pct": 99.3
     },
     {
       "stt": 40,
       "did": 1793159982119,
       "name": "ZN. Trang thiết bị phòng thí nghiệm",
+      "total": 300,
+      "new": 295,
+      "learning": 3,
+      "review": 2,
+      "due": 0,
+      "progress_pct": 0.7
+    },
+    {
+      "stt": 41,
+      "did": 1793159996468,
+      "name": "ZO. Sách và Các thể loại văn học",
       "total": 300,
       "new": 300,
       "learning": 0,
@@ -1512,7 +1531,381 @@
       "progress_pct": 0.0
     },
     {
-      "stt": 41,
+      "stt": 42,
+      "did": 1793160008934,
+      "name": "ZP. Buổi hòa nhạc và Sân khấu biểu diễn",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 43,
+      "did": 1793160022541,
+      "name": "ZQ. Lịch sử và Di tích lịch sử",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 44,
+      "did": 1793160061961,
+      "name": "ZR. Thư viện và Tài liệu học thuật",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 45,
+      "did": 1793160075188,
+      "name": "ZS. Thể thao mạo hiểm",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 46,
+      "did": 1793160092543,
+      "name": "ZT. Ngôn ngữ học và Từ vựng học",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 47,
+      "did": 1793160105416,
+      "name": "ZU. Đồ thủ công mỹ nghệ",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 48,
+      "did": 1793160120557,
+      "name": "ZV. Truyện tranh và Phim hoạt hình",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 49,
+      "did": 1793160166398,
+      "name": "ZW. Giải thưởng và Danh hiệu học thuật",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 50,
+      "did": 1793160180275,
+      "name": "ZX. Nhạc kịch và Sân khấu kịch",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 51,
+      "did": 1793160194973,
+      "name": "ZY. Khám phá vùng đồi núi",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 52,
+      "did": 1793160209821,
+      "name": "ZZ. Hiện tượng thời tiết và Khí hậu",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 53,
+      "did": 1793160222579,
+      "name": "ZZA. Thực vật và Rừng",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 54,
+      "did": 1793160235117,
+      "name": "ZZB. Động vật hoang dã",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 55,
+      "did": 1793160251032,
+      "name": "ZZC. Đại dương và Bờ biển",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 56,
+      "did": 1793160261457,
+      "name": "ZZD. Thảm họa thiên nhiên",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 57,
+      "did": 1793160303630,
+      "name": "ZZE. Côn trùng và Vi sinh vật",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 58,
+      "did": 1793160323478,
+      "name": "ZZF. Vũ trụ và Hệ mặt trời",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 59,
+      "did": 1793160336162,
+      "name": "ZZG. Các loại khoáng sản và Đá",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 60,
+      "did": 1793160348078,
+      "name": "ZZH. Bảo vệ môi trường và Rác thải",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 61,
+      "did": 1793160360598,
+      "name": "ZZI. Linh kiện máy tính",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 62,
+      "did": 1793160372852,
+      "name": "ZZJ. Phần mềm và Ứng dụng di động",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 63,
+      "did": 1793163975512,
+      "name": "ZZK. Mạng Internet và Mạng xã hội",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 64,
+      "did": 1793163992673,
+      "name": "ZZL. Trí tuệ nhân tạo và Robot",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 65,
+      "did": 1793164005279,
+      "name": "ZZM. Đồ điện tử dân dụng",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 66,
+      "did": 1793164015271,
+      "name": "ZZN. Nguyên tố và Phản ứng hóa học",
+      "total": 300,
+      "new": 298,
+      "learning": 0,
+      "review": 2,
+      "due": 0,
+      "progress_pct": 0.7
+    },
+    {
+      "stt": 67,
+      "did": 1793164024917,
+      "name": "ZZO. Sinh học và Di truyền",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 68,
+      "did": 1793164036194,
+      "name": "ZZP. Các phát minh khoa học",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 69,
+      "did": 1793164054342,
+      "name": "ZZQ. Công nghệ sinh học",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 70,
+      "did": 1793164063153,
+      "name": "ZZR. Hệ thống đơn vị đo lường",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 71,
+      "did": 1793164075178,
+      "name": "ZZS. Vật lý và Các lực tự nhiên",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 72,
+      "did": 1793164082562,
+      "name": "ZZT. Các nguồn năng lượng",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 73,
+      "did": 1793164089728,
+      "name": "ZZU. Nông nghiệp và Trồng trọt",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 74,
+      "did": 1793164096970,
+      "name": "ZZV. Hệ sinh thái",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 75,
+      "did": 1793164106542,
+      "name": "ZZW. Thiết bị viễn thông",
+      "total": 300,
+      "new": 300,
+      "learning": 0,
+      "review": 0,
+      "due": 0,
+      "progress_pct": 0.0
+    },
+    {
+      "stt": 76,
       "did": 1793164255008,
       "name": "ZZZL. Vật liệu xây dựng",
       "total": 300,
