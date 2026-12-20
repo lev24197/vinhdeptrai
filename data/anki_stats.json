@@ -1,6 +1,6 @@
 {
   "deck_name": "Thử thách mỗi ngày 100 từ vựng",
-  "updated_at": "2026-12-20 14:14:48",
+  "updated_at": "2026-12-20 20:52:15",
   "summary": {
     "streak_days": 0,
     "days_studied_past_30": 27,
@@ -455,15 +455,15 @@
     }
   },
   "retrievability": {
-    "average_pct": 92.7,
-    "estimated_knowledge_cards": 11004,
-    "estimated_knowledge_notes": 3668,
+    "average_pct": 92.6,
+    "estimated_knowledge_cards": 10993,
+    "estimated_knowledge_notes": 3664,
     "bins": {
-      "0-70%": 400,
-      "71-80%": 211,
-      "81-90%": 1084,
-      "91-95%": 5731,
-      "96-100%": 4451
+      "0-70%": 417,
+      "71-80%": 199,
+      "81-90%": 1092,
+      "91-95%": 5754,
+      "96-100%": 4415
     }
   },
   "retention": {
@@ -480,16 +480,16 @@
       "count": 0
     },
     "last_week": {
-      "young": "94.6%",
-      "mature": "95.2%",
-      "total": "94.7%",
-      "count": 1057
+      "young": "94.0%",
+      "mature": "94.7%",
+      "total": "94.1%",
+      "count": 946
     },
     "last_month": {
       "young": "92.4%",
       "mature": "96.7%",
       "total": "92.6%",
-      "count": 8650
+      "count": 8616
     },
     "last_year": {
       "young": "90.3%",
