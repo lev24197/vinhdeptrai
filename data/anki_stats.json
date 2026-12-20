@@ -1,51 +1,51 @@
 {
   "deck_name": "Thử thách mỗi ngày 100 từ vựng",
-  "updated_at": "2026-12-20 20:52:15",
+  "updated_at": "2026-12-21 01:56:57",
   "summary": {
-    "streak_days": 0,
-    "days_studied_past_30": 27,
-    "total_reviews_past_30": 16172,
-    "avg_reviews_day": 599,
+    "streak_days": 9,
+    "days_studied_past_30": 29,
+    "total_reviews_past_30": 16185,
+    "avg_reviews_day": 558,
     "total_deck_cards": 22800,
-    "total_all_time_reviews": 43867,
-    "total_collection_reviews": 51828
+    "total_all_time_reviews": 43880,
+    "total_collection_reviews": 51841
   },
   "today": {
-    "cards_studied": 0,
-    "time_minutes": 0.0,
-    "seconds_per_card": 0.0,
+    "cards_studied": 4,
+    "time_minutes": 0.17,
+    "seconds_per_card": 2.5,
     "again_count": 0,
     "again_pct": 0.0,
     "hard_count": 0,
     "good_count": 0,
-    "easy_count": 0,
+    "easy_count": 4,
     "learn": 0,
-    "review": 0,
+    "review": 4,
     "relearn": 0
   },
   "card_counts": {
     "new": 10923,
     "new_pct": 47.91,
-    "learning": 137,
-    "learning_pct": 0.6,
+    "learning": 138,
+    "learning_pct": 0.61,
     "relearning": 0,
-    "young": 1713,
-    "young_pct": 7.51,
-    "mature": 10027,
-    "mature_pct": 43.98,
+    "young": 1706,
+    "young_pct": 7.48,
+    "mature": 10033,
+    "mature_pct": 44.0,
     "suspended": 0,
     "buried": 0,
     "total": 22800
   },
   "future_due": {
     "due_tomorrow": 119,
-    "total_future_30": 5922,
+    "total_future_30": 5918,
     "avg_reviews_day": 191,
-    "daily_load": 256,
+    "daily_load": 257,
     "days": [
       {
         "day": 0,
-        "count": 1642
+        "count": 1629
       },
       {
         "day": 1,
@@ -61,7 +61,7 @@
       },
       {
         "day": 4,
-        "count": 137
+        "count": 138
       },
       {
         "day": 5,
@@ -81,7 +81,7 @@
       },
       {
         "day": 9,
-        "count": 126
+        "count": 127
       },
       {
         "day": 10,
@@ -93,7 +93,7 @@
       },
       {
         "day": 12,
-        "count": 128
+        "count": 129
       },
       {
         "day": 13,
@@ -101,7 +101,7 @@
       },
       {
         "day": 14,
-        "count": 136
+        "count": 137
       },
       {
         "day": 15,
@@ -109,7 +109,7 @@
       },
       {
         "day": 16,
-        "count": 140
+        "count": 141
       },
       {
         "day": 17,
@@ -129,7 +129,7 @@
       },
       {
         "day": 21,
-        "count": 158
+        "count": 159
       },
       {
         "day": 22,
@@ -141,7 +141,7 @@
       },
       {
         "day": 24,
-        "count": 155
+        "count": 156
       },
       {
         "day": 25,
@@ -153,7 +153,7 @@
       },
       {
         "day": 27,
-        "count": 157
+        "count": 159
       },
       {
         "day": 28,
@@ -170,9 +170,9 @@
     ]
   },
   "reviews_history": {
-    "days_studied_30": 27,
-    "total_reviews_30": 16172,
-    "avg_reviews_day": 539.1,
+    "days_studied_30": 29,
+    "total_reviews_30": 16185,
+    "avg_reviews_day": 539.5,
     "daily": [
       {
         "day_offset": -29,
@@ -401,17 +401,17 @@
       {
         "day_offset": -1,
         "date": "2026-12-19",
-        "total": 0,
-        "mature": 0,
-        "young": 0,
+        "total": 9,
+        "mature": 1,
+        "young": 8,
         "relearn": 0
       },
       {
         "day_offset": 0,
         "date": "2026-12-20",
-        "total": 0,
+        "total": 4,
         "mature": 0,
-        "young": 0,
+        "young": 4,
         "relearn": 0
       }
     ]
@@ -420,13 +420,13 @@
     "median_months": 2.27,
     "median_days": 68,
     "bins": {
-      "1-5 ngày": 624,
-      "6-10 ngày": 526,
-      "11-20 ngày": 563,
-      "21-30 ngày": 350,
+      "1-5 ngày": 619,
+      "6-10 ngày": 527,
+      "11-20 ngày": 560,
+      "21-30 ngày": 353,
       "1-2 tháng": 2208,
-      "2-3 tháng": 6488,
-      "3-6 tháng": 720,
+      "2-3 tháng": 6489,
+      "3-6 tháng": 722,
       "6-12 tháng": 249,
       "> 1 năm": 12
     }
@@ -435,11 +435,11 @@
     "median_months": 2.19,
     "median_days": 65.6,
     "bins": {
-      "0-10 ngày": 1271,
-      "11-30 ngày": 907,
+      "0-10 ngày": 1266,
+      "11-30 ngày": 909,
       "1-2 tháng": 1791,
-      "2-3 tháng": 6946,
-      "3-6 tháng": 705,
+      "2-3 tháng": 6947,
+      "3-6 tháng": 707,
       "6-12 tháng": 255,
       "> 1 năm": 2
     }
@@ -447,55 +447,55 @@
   "difficulty": {
     "median_pct": 0,
     "bins": {
-      "0-20%": 9151,
+      "0-20%": 9152,
       "21-40%": 310,
-      "41-60%": 662,
+      "41-60%": 661,
       "61-80%": 476,
       "81-100%": 1278
     }
   },
   "retrievability": {
-    "average_pct": 92.6,
-    "estimated_knowledge_cards": 10993,
-    "estimated_knowledge_notes": 3664,
+    "average_pct": 92.5,
+    "estimated_knowledge_cards": 10987,
+    "estimated_knowledge_notes": 3662,
     "bins": {
-      "0-70%": 417,
-      "71-80%": 199,
-      "81-90%": 1092,
-      "91-95%": 5754,
-      "96-100%": 4415
+      "0-70%": 445,
+      "71-80%": 169,
+      "81-90%": 1095,
+      "91-95%": 5759,
+      "96-100%": 4409
     }
   },
   "retention": {
     "today": {
-      "young": "N/A",
+      "young": "100.0%",
       "mature": "N/A",
-      "total": "N/A",
-      "count": 0
+      "total": "100.0%",
+      "count": 4
     },
     "yesterday": {
-      "young": "N/A",
-      "mature": "N/A",
-      "total": "N/A",
-      "count": 0
+      "young": "87.5%",
+      "mature": "100.0%",
+      "total": "88.9%",
+      "count": 9
     },
     "last_week": {
-      "young": "94.0%",
-      "mature": "94.7%",
-      "total": "94.1%",
-      "count": 946
+      "young": "94.2%",
+      "mature": "100.0%",
+      "total": "95.5%",
+      "count": 67
     },
     "last_month": {
       "young": "92.4%",
       "mature": "96.7%",
       "total": "92.6%",
-      "count": 8616
+      "count": 8591
     },
     "last_year": {
       "young": "90.3%",
       "mature": "96.6%",
       "total": "90.4%",
-      "count": 19219
+      "count": 19232
     }
   },
   "hourly_breakdown": [
@@ -606,8 +606,8 @@
     },
     {
       "hour": 21,
-      "count": 6351,
-      "pass_rate": 72.5
+      "count": 6360,
+      "pass_rate": 72.6
     },
     {
       "hour": 22,
@@ -616,7 +616,7 @@
     },
     {
       "hour": 23,
-      "count": 7082,
+      "count": 7086,
       "pass_rate": 77.7
     }
   ],
@@ -628,16 +628,16 @@
       "easy": 11633
     },
     "young": {
-      "again": 1821,
+      "again": 1822,
       "hard": 92,
       "good": 33,
-      "easy": 16747
+      "easy": 16758
     },
     "mature": {
       "again": 18,
       "hard": 1,
       "good": 0,
-      "easy": 507
+      "easy": 508
     }
   },
   "cards_added": {
@@ -1088,6 +1088,14 @@
     {
       "date": "2026-12-18",
       "count": 291
+    },
+    {
+      "date": "2026-12-19",
+      "count": 9
+    },
+    {
+      "date": "2026-12-20",
+      "count": 4
     }
   ],
   "subdecks": [
@@ -1317,10 +1325,10 @@
       "name": "U. Sự kiện, Lễ hội và Tiệc tùng",
       "total": 300,
       "new": 0,
-      "learning": 0,
-      "review": 300,
-      "due": 19,
-      "progress_pct": 100.0
+      "learning": 1,
+      "review": 299,
+      "due": 10,
+      "progress_pct": 99.7
     },
     {
       "stt": 22,
@@ -1440,7 +1448,7 @@
       "new": 0,
       "learning": 0,
       "review": 300,
-      "due": 30,
+      "due": 26,
       "progress_pct": 100.0
     },
     {
